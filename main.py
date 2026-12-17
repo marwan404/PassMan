@@ -5,6 +5,7 @@ from prettyprint_helpers import prRed, prGreen, prYellow
 from crypto import init, unlock, find_bytes, save
 from commands import execute
 
+
 def main():
 
     vaultPath = ".vault"
